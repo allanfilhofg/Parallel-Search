@@ -336,5 +336,5 @@ Os arquivos CSV e PNG serão gerados nos respectivos diretórios do projeto.
 
 ## Repositório GitHub
 
-**Link do projeto:** [INSERIR AQUI O LINK DO REPOSITÓRIO GITHUB]
+**Link do projeto:** https://github.com/allanfilhofg/Parallel-Search/tree/main
 
